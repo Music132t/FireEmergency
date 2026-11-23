@@ -1,0 +1,396 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safety Video | Escape Ready</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #F1F2F7;
+            color: #07103B;
+        }
+
+        /* HEADER */
+        .header {
+            background-color: #030D3D;
+            min-height: 65px;
+            padding: 10px 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* LOGO */
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .logo-icon {
+            border: 2px solid white;
+            border-radius: 8px;
+            padding: 3px;
+        }
+
+        .logo-icon img {
+            width: 40px;
+            height: 40px;
+            object-fit: contain;
+            display: block;
+        }
+
+        .logo h1 {
+            color: white;
+            font-size: 25px;
+            line-height: 22px;
+        }
+
+        .logo h1 span {
+            color: #FF7628;
+        }
+
+        .logo p {
+            color: white;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        /* NAVIGATION */
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: #FF7628;
+        }
+
+        /* HERO */
+        .hero {
+            background-color: #030D3D;
+            text-align: center;
+            padding: 50px 20px;
+            border-bottom: 8px solid #321078;
+        }
+
+        .hero h2 {
+            color: white;
+            font-size: clamp(28px, 4vw, 42px);
+            font-weight: 800;
+        }
+
+        .hero h2 span {
+            color: #FF7628;
+        }
+
+        .hero p {
+            color: white;
+            font-size: 15px;
+            margin-top: 12px;
+            letter-spacing: 1px;
+        }
+
+        /* VIDEO SECTION */
+        .video-section {
+            max-width: 950px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .video-title {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .video-title h2 {
+            font-size: 25px;
+            margin-top: 10px;
+        }
+
+        .video-title p {
+            color: #666;
+            margin-top: 8px;
+            font-size: 14px;
+        }
+
+        /* VIDEO PLAYER */
+        .video-container {
+            background-color: #301078;
+            padding: 12px;
+            border: 3px solid #FF7628;
+            border-radius: 15px;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.15);
+        }
+
+        video {
+            display: block;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            background-color: black;
+            border-radius: 8px;
+        }
+
+        .video-note {
+            color: white;
+            text-align: center;
+            font-size: 11px;
+            padding: 10px 5px 2px;
+        }
+
+        /* DESCRIPTION */
+        .description {
+            text-align: center;
+            padding: 25px 10px;
+        }
+
+        .description h2 {
+            font-size: 21px;
+            margin-bottom: 10px;
+        }
+
+        .description p {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        /* REMINDER */
+        .reminder {
+            background-color: #301078;
+            color: white;
+            margin: 20px;
+            padding: 25px;
+            border-radius: 18px;
+            text-align: center;
+        }
+
+        .reminder h2 {
+            color: #FF7628;
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+
+        .reminder ul {
+            list-style: none;
+            line-height: 1.9;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        /* BACK BUTTON */
+        .back-button {
+            display: inline-block;
+            background-color: #E76B00;
+            color: white;
+            text-decoration: none;
+            padding: 11px 20px;
+            border-radius: 6px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-top: 15px;
+            transition: 0.3s;
+        }
+
+        .back-button:hover {
+            background-color: #C65300;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #030D3D;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 12px;
+            margin-top: 40px;
+        }
+
+        /* MOBILE */
+        @media (max-width: 768px) {
+            .header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+            }
+
+            nav a {
+                font-size: 11px;
+            }
+
+            .reminder {
+                margin: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                <img src="fire.png" alt="Escape Ready Logo">
+            </div>
+
+            <div>
+                <h1>ESCAPE <span>READY</span></h1>
+                <p>PPD JASIN</p>
+            </div>
+
+        </div>
+
+        <!-- NAVIGATION -->
+        <nav>
+            <a href="escape_ready_one_page.html">HOME</a>
+            <a href="escape_ready_one_page.html#evacuation">EVACUATION MAP</a>
+            <a href="safety-video.html" class="active">SAFETY VIDEO</a>
+            <a href="escape_ready_one_page.html#guide">SAFETY GUIDE</a>
+            <a href="escape_ready_one_page.html#about">ABOUT</a>
+        </nav>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <h2>
+            FIRE SAFETY
+            <span>AWARENESS</span>
+        </h2>
+
+        <p>WATCH. LEARN. PREPARE. STAY SAFE.</p>
+
+    </section>
+
+
+    <!-- VIDEO SECTION -->
+    <section class="video-section">
+
+        <div class="video-title">
+
+            <span style="background:#E76B00; color:white;
+            padding:6px 10px; border-radius:5px;
+            font-size:10px; font-weight:bold;">
+                WATCH & LEARN
+            </span>
+
+            <h2>KNOW YOUR EVACUATION ROUTE</h2>
+
+            <p>
+                Learn what to do during a fire emergency
+                through our safety awareness video.
+            </p>
+
+        </div>
+
+
+        <!-- VIDEO PLAYER -->
+        <div class="video-container">
+
+            <video id="fireVideo"
+                   controls
+                   autoplay
+                   muted
+                   playsinline
+                   preload="auto">
+
+                <source src="fire-safety.mp4" type="video/mp4">
+
+                Your browser does not support video playback.
+
+            </video>
+
+            <p class="video-note">
+                Use the video controls to play, pause and adjust volume.
+            </p>
+
+        </div>
+
+
+        <!-- DESCRIPTION -->
+        <div class="description">
+
+            <h2>BE PREPARED. STAY SAFE.</h2>
+
+            <p>
+                Understanding fire evacuation procedures is important
+                to protect yourself and others during an emergency.
+                Watch this video to learn about emergency exits,
+                evacuation procedures and assembly points.
+            </p>
+
+            <a href="escape_ready_one_page.html" class="back-button">
+                ← BACK TO HOME
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- SAFETY REMINDER -->
+    <section class="reminder">
+
+        <h2>REMEMBER DURING A FIRE EMERGENCY</h2>
+
+        <ul>
+            <li>• DO NOT PANIC</li>
+            <li>• DO NOT USE LIFTS</li>
+            <li>• FOLLOW THE EMERGENCY EXIT SIGNS</li>
+            <li>• PROCEED TO THE ASSEMBLY POINT</li>
+            <li>• WAIT FOR FURTHER INSTRUCTIONS</li>
+        </ul>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>© 2026 ESCAPE READY | PPD JASIN</p>
+
+    </footer>
+
+
+    <!-- AUTOPLAY SCRIPT -->
+    <script>
+
+        const video = document.getElementById("fireVideo");
+
+        video.play().catch(function() {
+            console.log("Autoplay blocked. Press play to start.");
+        });
+
+    </script>
+
+</body>
+</html>
