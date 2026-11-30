@@ -1,0 +1,742 @@
+
+/* GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #F1F2F7;
+    color: #07103B;
+}
+
+/* HEADER */
+.header {
+    background: #030D3D;
+    min-height: 65px;
+    padding: 10px 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo-icon {
+    border: 2px solid white;
+    border-radius: 8px;
+    padding: 3px;
+}
+
+.logo-icon img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    display: block;
+}
+
+.logo h1 {
+    color: white;
+    font-size: 25px;
+    line-height: 22px;
+}
+
+.logo h1 span {
+    color: #FF7628;
+}
+
+.logo p {
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* NAVIGATION */
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #FF7628;
+}
+
+/* HERO */
+.hero {
+    background: #030D3D;
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 6%;
+    border-bottom: 8px solid #321078;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero-label {
+    color: #FF7628;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h2 {
+    color: white;
+    font-size: clamp(35px, 5vw, 55px);
+    font-weight: 900;
+    line-height: 1.05;
+    margin-top: 15px;
+}
+
+.hero h2 span {
+    display: block;
+    color: #FF7628;
+}
+
+.hero p {
+    color: white;
+    line-height: 1.5;
+    margin-top: 12px;
+    font-size: 15px;
+}
+
+.hero-button {
+    display: inline-block;
+    margin-top: 22px;
+    background: #FF7628;
+    color: white;
+    text-decoration: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background: #E45A14;
+    transform: translateY(-3px);
+}
+
+.hero-icon img {
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+}
+
+/* INTRODUCTION */
+.introduction {
+    text-align: center;
+    padding: 45px 20px 25px;
+    max-width: 850px;
+    margin: auto;
+}
+
+.introduction h2 {
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.introduction p {
+    color: #666;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+/* GUIDE CARDS */
+.guide-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    padding: 20px 5%;
+}
+
+.guide-card {
+    background: white;
+    border: 2px solid #FF7628;
+    border-radius: 13px;
+    padding: 25px 20px;
+    transition: 0.3s;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.guide-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.1);
+}
+
+.guide-icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.green-icon {
+    background: #16834C;
+}
+
+.orange-icon {
+    background: #E76B00;
+}
+
+.purple-icon {
+    background: #301078;
+}
+
+.guide-card h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.card-description {
+    color: #666;
+    font-size: 13px;
+    margin-bottom: 18px;
+    line-height: 1.5;
+}
+
+.guide-card ul {
+    padding-left: 18px;
+}
+
+.guide-card li {
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 8px;
+}
+
+/* SECTION HEADINGS */
+.section-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 30px;
+}
+
+.section-heading > span {
+    color: #FF7628;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    font-size: 28px;
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* EXTINGUISHER SECTION */
+.extinguisher-section {
+    padding: 50px 5%;
+    background: white;
+    margin-top: 30px;
+}
+
+.extinguisher-intro {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 30px;
+    align-items: center;
+    max-width: 950px;
+    margin: 0 auto 45px;
+    background: #F1F2F7;
+    border-radius: 15px;
+    padding: 25px;
+}
+
+.extinguisher-image {
+    background: white;
+    border-radius: 12px;
+    min-height: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+}
+
+.extinguisher-image img {
+    width: 100%;
+    max-height: 200px;
+    object-fit: contain;
+}
+
+.extinguisher-info h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.extinguisher-info > p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* WARNING */
+.warning-note {
+    background: #FFF0E6;
+    border-left: 5px solid #E76B00;
+    padding: 15px;
+    margin-top: 18px;
+    border-radius: 5px;
+}
+
+.warning-note strong {
+    color: #C65300;
+    font-size: 12px;
+}
+
+.warning-note p {
+    color: #493C35;
+    font-size: 12px;
+    line-height: 1.6;
+    margin-top: 7px;
+}
+
+/* EXTINGUISHER TYPES */
+.subheading {
+    text-align: center;
+    font-size: 21px;
+    margin-bottom: 22px;
+}
+
+.extinguisher-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.extinguisher-card {
+    background: #F1F2F7;
+    border-radius: 12px;
+    overflow: hidden;
+    padding-bottom: 18px;
+    transition: 0.3s;
+}
+
+.extinguisher-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 7px 15px rgba(0,0,0,0.1);
+}
+
+.type-color {
+    height: 12px;
+}
+
+.red {
+    background: #E53935;
+}
+
+.cream {
+    background: #F2D9A6;
+}
+
+.black {
+    background: #252525;
+}
+
+.blue {
+    background: #2876D2;
+}
+
+.extinguisher-card h3 {
+    font-size: 15px;
+    margin: 18px 15px 10px;
+}
+
+.extinguisher-card p {
+    color: #666;
+    font-size: 12px;
+    line-height: 1.6;
+    padding: 0 15px;
+    min-height: 78px;
+}
+
+.type-label {
+    display: inline-block;
+    margin: 15px;
+    background: #301078;
+    color: white;
+    border-radius: 4px;
+    padding: 7px 9px;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+/* EXTINGUISHER PRECAUTIONS */
+.extinguisher-safety {
+    background: #030D3D;
+    color: white;
+    border-radius: 15px;
+    padding: 30px;
+    max-width: 950px;
+    margin: 45px auto;
+}
+
+.extinguisher-safety > h3 {
+    text-align: center;
+    color: #FF7628;
+    font-size: 23px;
+    margin-bottom: 25px;
+}
+
+.safety-steps {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.safety-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    background: #101D52;
+    padding: 18px;
+    border-radius: 10px;
+}
+
+.safety-step > span {
+    min-width: 38px;
+    height: 38px;
+    background: #E76B00;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.safety-step h4 {
+    color: #FF7628;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.safety-step p {
+    font-size: 12px;
+    color: #E5E5E5;
+    line-height: 1.6;
+}
+
+/* FAQ */
+.extinguisher-faq {
+    max-width: 850px;
+    margin: auto;
+}
+
+.extinguisher-faq > h3 {
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.faq-item {
+    background: #F1F2F7;
+    border: 1px solid #FF7628;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    overflow: hidden;
+}
+
+.faq-question {
+    width: 100%;
+    padding: 17px;
+    border: none;
+    background: transparent;
+    color: #07103B;
+    font-weight: bold;
+    font-size: 13px;
+    text-align: left;
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+    gap: 15px;
+}
+
+.faq-question span {
+    color: #E76B00;
+    font-size: 20px;
+}
+
+.faq-answer {
+    display: none;
+    padding: 0 17px 17px;
+}
+
+.faq-answer p {
+    color: #555;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.faq-item.open .faq-answer {
+    display: block;
+}
+
+.faq-item.open .faq-question span {
+    transform: rotate(45deg);
+}
+
+/* REMINDERS */
+.reminder-section {
+    background: #030D3D;
+    padding: 40px 5%;
+    margin-top: 35px;
+}
+
+.reminder-section > h2 {
+    text-align: center;
+    color: #FF7628;
+    margin-bottom: 25px;
+    font-size: 25px;
+}
+
+.reminder-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.reminder-item {
+    background: white;
+    border-radius: 10px;
+    padding: 20px 12px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.reminder-item:hover {
+    transform: translateY(-5px);
+}
+
+.reminder-item span {
+    font-size: 30px;
+}
+
+.reminder-item h3 {
+    font-size: 13px;
+    margin: 12px 0 8px;
+}
+
+.reminder-item p {
+    font-size: 12px;
+    color: #666;
+    line-height: 1.5;
+}
+
+/* EMERGENCY CONTACT */
+.emergency-contact {
+    background: #301078;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.emergency-contact h2 {
+    color: #FF7628;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.emergency-contact > p {
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.contact-number {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    background: white;
+    color: #07103B;
+    padding: 15px 30px;
+    border-radius: 10px;
+    margin: 20px 0 12px;
+}
+
+.contact-number span {
+    font-size: 30px;
+}
+
+.contact-number h3 {
+    font-size: 11px;
+}
+
+.contact-number a {
+    color: #E76B00;
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.emergency-contact .contact-note {
+    font-size: 11px;
+    color: #E5DDFC;
+}
+
+/* FINAL REMINDER */
+.final-reminder {
+    text-align: center;
+    padding: 40px 15px;
+    background: white;
+}
+
+.final-reminder h2 {
+    color: #E76B00;
+    font-size: 25px;
+}
+
+.final-reminder h3 {
+    margin: 12px 0;
+    font-size: 19px;
+}
+
+.final-reminder p {
+    color: #666;
+    font-size: 13px;
+}
+
+.final-reminder a {
+    display: inline-block;
+    margin-top: 20px;
+    background: #16834C;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.final-reminder a:hover {
+    background: #10683B;
+}
+
+/* FOOTER */
+footer {
+    background: #030D3D;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+
+    .guide-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .extinguisher-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .reminder-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .header {
+        flex-wrap: wrap;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 10px;
+    }
+
+    .hero {
+        padding: 35px 20px;
+    }
+
+    .hero-icon img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .guide-container {
+        grid-template-columns: 1fr;
+    }
+
+    .extinguisher-intro {
+        grid-template-columns: 1fr;
+    }
+
+    .extinguisher-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .safety-steps {
+        grid-template-columns: 1fr;
+    }
+
+    .reminder-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .extinguisher-safety {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 380px) {
+
+    .reminder-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
