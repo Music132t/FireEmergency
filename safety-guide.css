@@ -740,3 +740,246 @@ footer {
     }
 
 }
+
+
+/* FIRE EXTINGUISHER USAGE INTRO */
+.usage-intro {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 25px;
+    align-items: center;
+    max-width: 950px;
+    margin: 0 auto 45px;
+    background: #F1F2F7;
+    border-radius: 15px;
+    padding: 25px;
+}
+
+.usage-icon {
+    background: white;
+    border-radius: 10px;
+    width: fit-content;
+    height: fit-content;
+    padding: 5px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.usage-icon img {
+    display: block;
+    width: 280px;
+    height: auto;
+    max-height: 200px;
+    object-fit: contain;
+}
+
+.usage-description h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.usage-description > p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* SAFETY WARNING */
+.danger-banner {
+    background: #FFF0E6;
+    border-left: 5px solid #E76B00;
+    padding: 15px;
+    margin-top: 18px;
+    border-radius: 5px;
+}
+
+.danger-banner strong {
+    color: #C65300;
+    font-size: 13px;
+}
+
+.danger-banner p {
+    color: #493C35;
+    font-size: 12px;
+    line-height: 1.6;
+    margin-top: 7px;
+}
+
+/* USAGE DECISION CARDS */
+.usage-subtitle {
+    text-align: center;
+    max-width: 700px;
+    margin: -10px auto 25px;
+    color: #666;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.decision-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 17px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.decision-card {
+    background: #F1F2F7;
+    border: 1px solid #FF7628;
+    border-radius: 12px;
+    padding: 20px 15px;
+    position: relative;
+    transition: 0.3s;
+}
+
+.decision-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 7px 15px rgba(0,0,0,0.1);
+}
+
+.decision-number {
+    position: absolute;
+    top: 12px;
+    right: 13px;
+    background: #301078;
+    color: white;
+    padding: 6px 9px;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.decision-icon {
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.decision-card h3 {
+    font-size: 14px;
+    margin-bottom: 10px;
+    color: #07103B;
+}
+
+.decision-card p {
+    font-size: 12px;
+    line-height: 1.6;
+    color: #666;
+}
+
+/* EVACUATION WARNING FLOW */
+.usage-flow {
+    max-width: 950px;
+    margin: 45px auto;
+    background: #030D3D;
+    color: white;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.usage-flow > h3 {
+    text-align: center;
+    color: #FF7628;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.flow-description {
+    text-align: center;
+    color: #E5E5E5;
+    font-size: 13px;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.flow-item {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background: #101D52;
+    padding: 18px;
+    border-radius: 10px;
+    margin-bottom: 13px;
+}
+
+.flow-item > span {
+    font-size: 30px;
+    min-width: 40px;
+    text-align: center;
+}
+
+.flow-item h4 {
+    color: #FF7628;
+    font-size: 13px;
+    margin-bottom: 7px;
+}
+
+.flow-item p {
+    color: #E5E5E5;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* FINAL EXTINGUISHER MESSAGE */
+.extinguisher-message {
+    max-width: 950px;
+    margin: 35px auto;
+    padding: 22px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #FFF0E6;
+    border: 2px solid #FF7628;
+    border-radius: 12px;
+}
+
+.message-icon {
+    font-size: 42px;
+}
+
+.extinguisher-message h3 {
+    color: #C65300;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.extinguisher-message p {
+    color: #493C35;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 900px) {
+
+    .decision-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .usage-intro {
+        grid-template-columns: 1fr;
+    }
+
+    .decision-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .usage-flow {
+        padding: 20px;
+    }
+
+    .usage-flow > h3 {
+        font-size: 18px;
+    }
+
+    .extinguisher-message {
+        align-items: flex-start;
+        padding: 15px;
+    }
+
+}
