@@ -187,10 +187,10 @@ nav a.active {
 
 .card img {
     position: absolute;
-    right: 3px;
-    bottom: 5px;
-    width: 48%;
-    height: 75%;
+    right: 1%;
+    bottom: 2px;
+    width: 50%;
+    height: 90%;
     object-fit: contain;
 }
 
