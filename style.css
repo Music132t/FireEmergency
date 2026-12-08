@@ -187,10 +187,10 @@ nav a.active {
 
 .card img {
     position: absolute;
-    right: 1%;
-    bottom: 2px;
-    width: 50%;
-    height: 90%;
+    right: 3px;
+    bottom: 5px;
+    width: 48%;
+    height: 75%;
     object-fit: contain;
 }
 
@@ -256,7 +256,9 @@ nav a.active {
 }
 
 
+
 /* EMERGENCY BAR */
+
 .emergency-bar {
     display: flex;
     align-items: stretch;
@@ -266,35 +268,41 @@ nav a.active {
     border: 2px solid #301078;
     border-radius: 20px;
     overflow: hidden;
-    min-height: 78px;
+    min-height: 130px;
 }
+
+/* ALL SECTION HEADINGS */
 
 .emergency-bar h3 {
     color: #FF7628;
-    font-size: 14px;
-    margin-bottom: 5px;
+    font-size: 16px;
+    margin-bottom: 8px;
 }
+
+/* FOUR SECTIONS */
 
 .qr-section,
 .contact-section,
 .remember-section,
-.exit-section {
-    padding: 7px;
+.action-section {
+    padding: 12px 15px;
     border-right: 2px solid white;
 }
 
+/* QR SECTION */
+
 .qr-section {
-    width: 24%;
+    width: 22%;
     display: flex;
     align-items: center;
-    gap: 6px;
+    gap: 8px;
 }
 
 .qr-placeholder {
     background-color: white;
     color: black;
-    min-width: 58px;
-    height: 58px;
+    min-width: 65px;
+    height: 65px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -303,51 +311,51 @@ nav a.active {
 }
 
 .qr-section p {
-    font-size: 10px;
+    font-size: 11px;
     font-weight: bold;
-    line-height: 1.3;
+    line-height: 1.4;
 }
+
+/* CONTACT SECTION */
 
 .contact-section {
-    width: 30%;
-    text-align: center;
+    width: 26%;
+    font-weight: bold;
+    
 }
 
+.contact-section p {
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+/* REMEMBER SECTION */
+
 .remember-section {
-    width: 30%;
+    width: 27%;
     padding-left: 25px;
 }
 
 .remember-section ul {
     padding-left: 15px;
-    font-size: 9px;
+    font-size: 12px;
     font-weight: bold;
-    line-height: 1.3;
+    line-height: 1.5;
 }
 
-.exit-section {
-    width: 16%;
-    display: flex;
-    align-items: center;
-    justify-content: space-around;
+/* EMERGENCY ACTION */
+
+.action-section {
+    width: 25%;
     border-right: none;
 }
 
-.running-icon {
-    font-size: 35px;
-}
-
-.exit-door {
-    background-color: #D94E55;
-    border: 3px double #501020;
-    height: 65px;
-    width: 45px;
-    font-size: 8px;
+.action-section ul {
+    padding-left: 16px;
+    font-size: 11px;
     font-weight: bold;
-    text-align: center;
-    padding-top: 8px;
+    line-height: 1.5;
 }
-
 
 /* ABOUT */
 .about {
@@ -432,14 +440,16 @@ footer {
         flex-direction: column;
     }
 
-    .qr-section,
-    .contact-section,
-    .remember-section,
-    .exit-section {
-        width: 100%;
-        min-height: 75px;
-        border-right: none;
-        border-bottom: 1px solid white;
-    }
+    
+.qr-section,
+.contact-section,
+.remember-section,
+.action-section {
+    width: 100%;
+    min-height: 90px;
+    border-right: none;
+    border-bottom: 1px solid white;
+}
+
 
 }
